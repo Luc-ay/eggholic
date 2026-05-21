@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eggholic | Authentic Indian Egg Street Food</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h2>EGGHOLIC</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="menu.html">Our Menu</a></li>
+                <li><a href="index.html#locations">Locations</a></li>
+                <li><a href="index.html#rewards">Rewards</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary">Order Online</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('assets/egg_hero_1779403147298.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Authentic Indian<br><span class="highlight">Egg Street Food</span></h1>
+            <p>Experience the bold spices and vibrant flavors of India's famous street food. Made fresh, served hot.</p>
+            <div class="hero-btns">
+                <button class="btn btn-primary lg">Find a Location</button>
+                <button class="btn btn-secondary lg">Download App</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Rewards Highlight Section -->
+    <section class="rewards-banner" id="rewards">
+        <div class="container rewards-container">
+            <div class="rewards-text">
+                <h2>Join The Eggholic Club</h2>
+                <p>Earn <strong>10 points</strong> for every dollar spent. Sign up today and instantly get a <strong>$5 Welcome Reward!</strong></p>
+            </div>
+            <div class="rewards-action">
+                <button class="btn btn-dark">Sign Up Now &rarr;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Highlight Preview -->
+    <section class="menu-preview" id="menu">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>New Here? Try These</h2>
+                <p>A taste of our most popular Holic specials.</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('assets/egg_dish_1779403161221.png');"></div>
+                    <div class="menu-info">
+                        <h3>Lachko</h3>
+                        <p>Shredded green bell pepper cooked with cheese & running eggs.</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('assets/Egg%20Bhurji.webp');"></div>
+                    <div class="menu-info">
+                        <h3>Egg Bhurji</h3>
+                        <p>Indian style scrambled eggs cooked with veggies and spices.</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('assets/Masala%20Half%20Fry.webp');"></div>
+                    <div class="menu-info">
+                        <h3>Masala Half Fry</h3>
+                        <p>Sunny side up eggs cooked perfectly with a dash of street masala.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="menu.html" class="btn btn-outline">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Location Finder -->
+    <section class="locations-section" id="locations">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Hop On! Find Your Nearest Eggholic</h2>
+            </div>
+            
+            <div class="location-tabs">
+                <button class="loc-tab active" data-region="usa">USA</button>
+                <button class="loc-tab" data-region="canada">CANADA</button>
+                <button class="loc-tab" data-region="uk">UK</button>
+            </div>
+
+            <div class="location-content active" id="usa">
+                <div class="loc-grid">
+                    <a href="#" class="loc-item">Chicago, IL</a>
+                    <a href="#" class="loc-item">Schaumburg, IL</a>
+                    <a href="#" class="loc-item">Edison, NJ</a>
+                    <a href="#" class="loc-item">Irving, TX</a>
+                    <a href="#" class="loc-item">Queens, NY</a>
+                    <a href="#" class="loc-item">San Diego, CA</a>
+                </div>
+            </div>
+
+            <div class="location-content" id="canada">
+                <div class="loc-grid">
+                    <a href="#" class="loc-item">London, ON</a>
+                    <a href="#" class="loc-item">Brampton, ON</a>
+                    <a href="#" class="loc-item">Calgary, AB</a>
+                </div>
+            </div>
+
+            <div class="location-content" id="uk">
+                <div class="loc-grid">
+                    <a href="#" class="loc-item">Pinner, UK</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>EGGHOLIC</h2>
+                <p>&copy; 2026 Eggholic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
